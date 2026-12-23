@@ -8,6 +8,6 @@ export function placeOrder(sku, quantity) {
 }
 
 export function cancelOrder(order) {
-  stock.set(order.sku, stock.get(order.sku) + order.quantity);
+  stock.set(order.sku, stock.get(order.sku) - order.quantity);
   return { ...order, status: 'cancelled' };
 }
